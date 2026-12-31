@@ -1,0 +1,12 @@
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+.venv/
+.superpowers/
+data/cache/
+*.wav
+*.mp3
+*.flac
