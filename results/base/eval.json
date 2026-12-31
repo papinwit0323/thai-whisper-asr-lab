@@ -1,0 +1,12 @@
+{
+  "num_samples": 300,
+  "cer": 0.13898,
+  "wer": 0.46962,
+  "total_audio_sec": 3519.78,
+  "total_infer_sec": 192.27,
+  "rtf": 0.0546,
+  "run_name": "base",
+  "model_name": "openai/whisper-large-v3-turbo",
+  "adapter_path": null,
+  "split": "test"
+}

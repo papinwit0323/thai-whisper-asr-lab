@@ -1,0 +1,3 @@
+{"step": 5, "epoch": 0.3333333333333333, "elapsed_sec": 79.52, "loss": 1.6279613494873046, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 8e-05}
+{"step": 10, "epoch": 0.6666666666666666, "elapsed_sec": 92.87, "loss": 1.3228811264038085, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 9.381533400219318e-05}
+{"step": 15, "epoch": 1.0, "elapsed_sec": 106.17, "loss": 1.1860480308532715, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 7.128896457825364e-05}

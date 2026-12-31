@@ -1,0 +1,5 @@
+{"step": 20, "epoch": 0.12307692307692308, "elapsed_sec": 230.87, "loss": 1.3839975357055665, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 4.75e-05}
+{"step": 40, "epoch": 0.24615384615384617, "elapsed_sec": 352.1, "loss": 0.9847776412963867, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 9.75e-05}
+{"step": 60, "epoch": 0.36923076923076925, "elapsed_sec": 473.95, "loss": 0.7443129062652588, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 9.931428007686158e-05}
+{"step": 80, "epoch": 0.49230769230769234, "elapsed_sec": 595.87, "loss": 0.6716122150421142, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 9.713207455460894e-05}
+{"step": 100, "epoch": 0.6153846153846154, "elapsed_sec": 717.78, "loss": 0.6062037467956543, "eval_loss": null, "eval_cer": null, "eval_wer": null, "learning_rate": 9.351778479699499e-05}
